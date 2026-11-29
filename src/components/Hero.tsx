@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import type { Profile } from "../data/content";
 import ThemeToggle from "./ThemeToggle";
+import VerifiedBadge from "./VerifiedBadge";
 
 function initials(name: string) {
   return name
@@ -25,7 +26,9 @@ export default function Hero({ profile }: { profile: Profile }) {
           </div>
         )}
         <div>
-          <h1>{profile.name}</h1>
+          <h1>
+            {profile.name} <VerifiedBadge />
+          </h1>
           <p className="subtitle">{profile.title}</p>
         </div>
         <ThemeToggle />
@@ -43,8 +46,18 @@ export default function Hero({ profile }: { profile: Profile }) {
           <Fragment key={s.label}>
             {i > 0 && (i === socials.length - 1 ? ", and " : ", ")}
             {s.lead}{" "}
-            <a className="chip chip-brand" href={s.url} target="_blank" rel="noreferrer" 
-            style={{ "--hover-bg": s.hoverBg, "--hover-text": s.hoverText } as React.CSSProperties } >
+            <a
+              className="chip chip-brand"
+              href={s.url}
+              target="_blank"
+              rel="noreferrer"
+              style={
+                {
+                  "--hover-bg": s.hoverBg,
+                  "--hover-text": s.hoverText,
+                } as React.CSSProperties
+              }
+            >
               {s.label}
             </a>
           </Fragment>
