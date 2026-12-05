@@ -159,12 +159,7 @@ export const works: Work[] = [
     domain: "thinkcertified.com",
     url: "https://thinkcertified.com",
     image: "/works/thinkcertified.png",
-    tech: [
-      "WordPress",
-      "Gutenberg",
-      "Custom WordPress Theme",
-      "Custom Plugins",
-    ],
+    tech: ["WordPress", "Gutenberg", "Custom Theme", "Custom Plugin"],
   },
   {
     title: "Fiddlers Contest & Festival",
@@ -172,7 +167,7 @@ export const works: Work[] = [
     domain: "fiddlecontest.org",
     url: "https://www.fiddlecontest.org",
     image: "/works/fiddlecontest.png",
-    tech: ["WordPress", "Custom WordPress Theme"],
+    tech: ["WordPress", "Custom Theme"],
   },
   {
     title: "Christina Gressianu Photography",
@@ -188,7 +183,39 @@ export const works: Work[] = [
     domain: "blog.rodlocker.com",
     url: "https://blog.rodlocker.com/",
     image: "/works/blogrodlocker.png",
-    tech: ["WordPress", "Gutenberg", "Custom WordPress Theme"],
+    tech: ["WordPress", "Gutenberg", "Custom Theme"],
+  },
+  {
+    title: "Mrs. Michael Plumbers",
+    tagline: "Electrical & HVAC in Howell, MI",
+    domain: "mrsmichael.com",
+    url: "https://www.mrsmichael.com/",
+    image: "/works/mrsmichael.webp",
+    tech: ["WordPress", "Gutenberg", "Custom Theme"],
+  },
+  {
+    title: "Todd Liles",
+    tagline: "Turn Learning Into Earning Podcasts",
+    domain: "toddliles.com",
+    url: "https://www.toddliles.com/",
+    image: "/works/todd.webp",
+    tech: ["WordPress", "Gutenberg", "Custom Theme", "Custom Plugin"],
+  },
+  {
+    title: "Shaw's Home Comfort",
+    tagline: "HVAC and Plumbing Repairs",
+    domain: "shawsacandheating.com",
+    url: "https://www.shawsacandheating.com/",
+    image: "/works/SHAWSAC.webp",
+    tech: ["WordPress", "Custom Theme", "Custom Plugin"],
+  },
+  {
+    title: "OOTW Plumbing",
+    tagline: "Planetary Plumbing Perfection",
+    domain: "outofthisworldhomeservices.com",
+    url: "https://www.outofthisworldhomeservices.com/",
+    image: "/works/OOTW.webp",
+    tech: ["WordPress", "Custom Theme", "Custom Plugin"],
   },
 ];
 
@@ -218,19 +245,19 @@ export const notes: Note[] = [
 
 export const services: Service[] = [
   {
-    title: "Responsive Business Website Development",
+    title: "WordPress Website Development",
     summary:
-      "I build modern, responsive business websites using WordPress and Elementor. I focus on creating clean layouts, user-friendly navigation, and mobile-friendly designs that help businesses establish a professional online presence.",
+      "I build and customize responsive WordPress websites tailored to business needs. From custom themes and Elementor layouts to Gutenberg blocks and plugin customization, I create websites that are functional, easy to manage, and optimized for different devices",
   },
   {
     title: "Custom Web Application Development",
     summary:
-      "I develop custom web applications using Laravel and React, building functional and scalable solutions based on specific project requirements. I work on both front-end and back-end development, creating interactive user interfaces and reliable application functionalities.",
+      "I develop custom web applications using Laravel, PHP, Node.js, and React. Whether it's a business dashboard, an internal management system, or a custom platform, I build frontend and backend functionality around specific business requirements",
   },
   {
-    title: "Website Performance & SEO Optimization",
+    title: "API Integration & Business Automation",
     summary:
-      "I improve existing websites by focusing on loading speed, performance, and search engine optimization. I work on optimizing website structure, improving mobile responsiveness, and implementing SEO best practices.",
+      "I connect websites and applications with third-party services through REST APIs and custom integrations. From payment gateways and CRM platforms to advertising and accounting systems, I help businesses connect their tools and streamline workflows",
   },
 ];
 
