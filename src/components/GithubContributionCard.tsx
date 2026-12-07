@@ -32,16 +32,12 @@ export default function GithubContributionCard({
   style,
 }: GithubContributionCardProps) {
   const [isOpen, setIsOpen] = useState(false);
-  const [hasOpened, setHasOpened] = useState(false);
+  // const [hasOpened, setHasOpened] = useState(false);
   const [colorScheme, setColorScheme] = useState<"light" | "dark">("light");
 
   // Keep the calendar mounted during the closing animation
   const handleOpenChange = (open: boolean) => {
     setIsOpen(open);
-
-    if (open) {
-      setHasOpened(true);
-    }
   };
 
   // Detect application theme
@@ -96,34 +92,32 @@ export default function GithubContributionCard({
         sideOffset={10}
         className="github-hover-card"
       >
-        {hasOpened && (
-          <Suspense
-            fallback={
-              <div className="github-calendar-loading">
-                Loading contributions...
-              </div>
-            }
-          >
-            <GitHubCalendar
-              username={username}
-              colorScheme={colorScheme}
-              theme={calendarTheme}
-              blockSize={11}
-              blockMargin={4}
-              fontSize={11}
-              showTotalCount={true}
-              showColorLegend={false}
-              transformData={(contributions) => {
-                const cutoff = new Date();
-                cutoff.setMonth(cutoff.getMonth() - 6);
+        <Suspense
+          fallback={
+            <div className="github-calendar-loading">
+              Loading contributions...
+            </div>
+          }
+        >
+          <GitHubCalendar
+            username={username}
+            colorScheme={colorScheme}
+            theme={calendarTheme}
+            blockSize={11}
+            blockMargin={4}
+            fontSize={11}
+            showTotalCount={true}
+            showColorLegend={false}
+            transformData={(contributions) => {
+              const cutoff = new Date();
+              cutoff.setMonth(cutoff.getMonth() - 6);
 
-                const startDate = cutoff.toISOString().slice(0, 10);
+              const startDate = cutoff.toISOString().slice(0, 10);
 
-                return contributions.filter((item) => item.date >= startDate);
-              }}
-            />
-          </Suspense>
-        )}
+              return contributions.filter((item) => item.date >= startDate);
+            }}
+          />
+        </Suspense>
       </HoverCardContent>
     </HoverCard>
   );
